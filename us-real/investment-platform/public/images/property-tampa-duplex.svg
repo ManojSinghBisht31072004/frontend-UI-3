@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091122"/>
+      <stop offset="100%" stop-color="#172A4D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#sky3)"/>
+  <rect x="0" y="445" width="800" height="115" fill="#070C17"/>
+  <!-- Symmetrical Multi-Family Duplex -->
+  <rect x="120" y="160" width="275" height="285" fill="#1C2C4A" stroke="#324B78" stroke-width="2"/>
+  <rect x="405" y="160" width="275" height="285" fill="#192844" stroke="#324B78" stroke-width="2"/>
+  <rect x="105" y="145" width="590" height="18" fill="#F5B731"/>
+  <!-- Unit A Windows & Balcony -->
+  <rect x="155" y="195" width="90" height="85" fill="#F5B731" fill-opacity="0.82"/>
+  <rect x="275" y="195" width="85" height="85" fill="#FDE68A" fill-opacity="0.72"/>
+  <rect x="145" y="280" width="225" height="10" fill="#64748B"/>
+  <rect x="155" y="325" width="90" height="90" fill="#FDE68A" fill-opacity="0.75"/>
+  <rect x="285" y="335" width="58" height="110" fill="#0F172A" stroke="#F5B731" stroke-width="2"/>
+  <!-- Unit B Windows & Balcony -->
+  <rect x="440" y="195" width="85" height="85" fill="#FDE68A" fill-opacity="0.72"/>
+  <rect x="555" y="195" width="90" height="85" fill="#F5B731" fill-opacity="0.82"/>
+  <rect x="430" y="280" width="225" height="10" fill="#64748B"/>
+  <rect x="555" y="325" width="90" height="90" fill="#FDE68A" fill-opacity="0.75"/>
+  <rect x="457" y="335" width="58" height="110" fill="#0F172A" stroke="#F5B731" stroke-width="2"/>
+  <!-- Palms Silhouette -->
+  <path d="M72 445V295" stroke="#1E3156" stroke-width="8" stroke-linecap="round"/>
+  <path d="M72 295C52 270 30 278 18 292M72 295C95 268 118 278 130 292M72 295C55 258 75 245 96 258" stroke="#2B4473" stroke-width="5" stroke-linecap="round"/>
+</svg>

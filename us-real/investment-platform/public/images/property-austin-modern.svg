@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="60%" stop-color="#15223B"/>
+      <stop offset="100%" stop-color="#1E2F50"/>
+    </linearGradient>
+    <linearGradient id="glow1" x1="400" y1="220" x2="400" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5B731" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F5B731" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#sky1)"/>
+  <circle cx="620" cy="120" r="140" fill="url(#glow1)"/>
+  <path d="M0 440H800V560H0V440Z" fill="#080D18"/>
+  <!-- Modern Flat Roof Wing -->
+  <rect x="110" y="245" width="290" height="195" fill="#182642" stroke="#2D4168" stroke-width="2"/>
+  <rect x="95" y="230" width="320" height="18" fill="#F5B731"/>
+  <!-- Tall Main Residence Volume -->
+  <rect x="355" y="165" width="320" height="275" fill="#1E2E4E" stroke="#334B78" stroke-width="2"/>
+  <path d="M338 165L515 110L692 165H338Z" fill="#24375C" stroke="#F5B731" stroke-width="2.5"/>
+  <!-- Illuminated Glass Curtain Windows -->
+  <rect x="145" y="280" width="95" height="120" fill="#F5B731" fill-opacity="0.82"/>
+  <rect x="145" y="280" width="95" height="120" stroke="#0B1120" stroke-width="3"/>
+  <line x1="192.5" y1="280" x2="192.5" y2="400" stroke="#0B1120" stroke-width="3"/>
+  <rect x="275" y="280" width="60" height="160" fill="#0F172A" stroke="#3B5485" stroke-width="2"/>
+  <rect x="390" y="200" width="110" height="90" fill="#FDE68A" fill-opacity="0.78"/>
+  <rect x="530" y="200" width="110" height="90" fill="#F5B731" fill-opacity="0.72"/>
+  <rect x="390" y="320" width="250" height="105" fill="#F5B731" fill-opacity="0.88"/>
+  <line x1="473" y1="320" x2="473" y2="425" stroke="#0B1120" stroke-width="4"/>
+  <line x1="556" y1="320" x2="556" y2="425" stroke="#0B1120" stroke-width="4"/>
+  <!-- Landscaping & Terrace -->
+  <rect x="95" y="425" width="595" height="15" fill="#334B78"/>
+  <circle cx="85" cy="405" r="38" fill="#14233C"/>
+  <circle cx="715" cy="395" r="46" fill="#14233C"/>
+  <rect x="42" y="440" width="716" height="4" fill="#F5B731" fill-opacity="0.4"/>
+</svg>

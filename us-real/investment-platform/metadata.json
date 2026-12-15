@@ -1,0 +1,6 @@
+{
+  "name": "Crestline — US Real Estate Investment Platform",
+  "description": "AI-powered US real estate investment analysis, property discovery, renovation cost estimation, and neighborhood market intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

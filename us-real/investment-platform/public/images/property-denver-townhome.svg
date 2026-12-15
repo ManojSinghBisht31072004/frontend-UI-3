@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="sky6" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080E1C"/>
+      <stop offset="100%" stop-color="#162542"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#sky6)"/>
+  <!-- Distant Mountain Silhouette -->
+  <path d="M0 440L155 290L295 390L465 250L650 385L800 310V440H0Z" fill="#101B32"/>
+  <rect x="0" y="440" width="800" height="120" fill="#060A13"/>
+  <!-- Contemporary 3-Story Townhome Row -->
+  <rect x="180" y="130" width="145" height="310" fill="#1B2A47" stroke="#334B78" stroke-width="2"/>
+  <rect x="330" y="105" width="145" height="335" fill="#213357" stroke="#F5B731" stroke-width="2"/>
+  <rect x="480" y="130" width="145" height="310" fill="#1B2A47" stroke="#334B78" stroke-width="2"/>
+  <!-- Roofline Terraces -->
+  <rect x="330" y="95" width="145" height="10" fill="#F5B731"/>
+  <!-- Floor Windows -->
+  <rect x="205" y="165" width="95" height="65" fill="#FDE68A" fill-opacity="0.72"/>
+  <rect x="205" y="255" width="95" height="65" fill="#F5B731" fill-opacity="0.82"/>
+  <rect x="355" y="140" width="95" height="70" fill="#F5B731" fill-opacity="0.85"/>
+  <rect x="355" y="235" width="95" height="70" fill="#FDE68A" fill-opacity="0.8"/>
+  <rect x="505" y="165" width="95" height="65" fill="#F5B731" fill-opacity="0.75"/>
+  <rect x="505" y="255" width="95" height="65" fill="#FDE68A" fill-opacity="0.72"/>
+  <!-- Garage Bays -->
+  <rect x="205" y="348" width="95" height="92" fill="#0E1729" stroke="#334B78" stroke-width="2"/>
+  <rect x="355" y="348" width="95" height="92" fill="#0E1729" stroke="#F5B731" stroke-width="2"/>
+  <rect x="505" y="348" width="95" height="92" fill="#0E1729" stroke="#334B78" stroke-width="2"/>
+</svg>

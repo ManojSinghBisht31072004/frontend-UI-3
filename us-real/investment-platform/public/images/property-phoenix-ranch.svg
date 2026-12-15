@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1525"/>
+      <stop offset="100%" stop-color="#222B45"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#sky4)"/>
+  <circle cx="170" cy="145" r="54" fill="#F5B731" fill-opacity="0.22"/>
+  <rect x="0" y="438" width="800" height="122" fill="#0A0F1C"/>
+  <!-- Low-Slung Desert Modern Ranch -->
+  <rect x="95" y="265" width="610" height="173" fill="#1C2944" stroke="#364C78" stroke-width="2"/>
+  <path d="M70 265H730L705 235H95L70 265Z" fill="#2A3C63" stroke="#F5B731" stroke-width="2.5"/>
+  <!-- Clerestory & Full Height Glass -->
+  <rect x="135" y="295" width="160" height="115" fill="#F5B731" fill-opacity="0.8"/>
+  <rect x="330" y="295" width="140" height="115" fill="#FDE68A" fill-opacity="0.72"/>
+  <rect x="515" y="305" width="150" height="133" fill="#131E34" stroke="#3B5382" stroke-width="2"/>
+  <line x1="515" y1="340" x2="665" y2="340" stroke="#2D4168" stroke-width="2"/>
+  <line x1="515" y1="375" x2="665" y2="375" stroke="#2D4168" stroke-width="2"/>
+  <line x1="515" y1="410" x2="665" y2="410" stroke="#2D4168" stroke-width="2"/>
+  <!-- Courtyard Pool Reflection -->
+  <rect x="130" y="458" width="340" height="24" rx="4" fill="#1D4ED8" fill-opacity="0.35" stroke="#F5B731" stroke-opacity="0.4"/>
+</svg>
