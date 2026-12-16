@@ -1,0 +1,6 @@
+{
+  "name": "Soleek Lab",
+  "description": "Soleek Lab builds scalable digital products, custom web and mobile applications, SaaS platforms, and cloud engineering solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
