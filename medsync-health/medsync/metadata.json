@@ -1,0 +1,6 @@
+{
+  "name": "MedSync Health",
+  "description": "Connected healthcare platform, interactive patient portal, API integration showcase, and operational monitoring console prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
