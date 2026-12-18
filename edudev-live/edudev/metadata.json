@@ -1,0 +1,6 @@
+{
+  "name": "EduDev Live",
+  "description": "Live tutoring & interactive full-stack web development LMS platform for students, parents, and tutors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
