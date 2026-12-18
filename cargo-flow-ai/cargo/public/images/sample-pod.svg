@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 820" fill="none">
+  <rect width="640" height="820" fill="#FFFFFF"/>
+  <rect x="24" y="24" width="592" height="772" rx="4" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="48" y="48" width="544" height="68" rx="4" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="68" y="82" font-family="sans-serif" font-size="20" font-weight="700" fill="#065F46">PROOF OF DELIVERY (e-POD)</text>
+  <text x="68" y="102" font-family="monospace" font-size="12" fill="#047857">POD NO: POD-2026-4419  |  REF: SF-1002</text>
+
+  <rect x="48" y="140" width="544" height="110" rx="4" stroke="#E2E8F0"/>
+  <text x="64" y="168" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">DELIVERY RECEIPT SUMMARY</text>
+  <text x="64" y="196" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F172A">Delivered To: Acme Corp Receiving Hub - Dock 12, Dubai</text>
+  <text x="64" y="222" font-family="monospace" font-size="12" fill="#334155">RECEIVED BY: A. MANSOUR  |  PACKAGES: 14 / 14 INTACT</text>
+
+  <rect x="48" y="274" width="544" height="180" rx="4" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="64" y="302" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">CONDITION &amp; INSPECTION CHECKLIST</text>
+  <text x="64" y="334" font-family="sans-serif" font-size="13" fill="#0F172A">[x] Outer carton seals intact upon arrival</text>
+  <text x="64" y="362" font-family="sans-serif" font-size="13" fill="#0F172A">[x] Piece count verified against AWB 176-58291044</text>
+  <text x="64" y="390" font-family="sans-serif" font-size="13" fill="#0F172A">[x] Cold-chain temperature log within range (+4.2C)</text>
+  <text x="64" y="418" font-family="sans-serif" font-size="13" fill="#0F172A">[x] Zero cargo exception or damage noted</text>
+
+  <rect x="48" y="484" width="544" height="140" rx="4" stroke="#CBD5E1"/>
+  <text x="64" y="512" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">RECIPIENT ELECTRONIC SIGNATURE</text>
+  <path d="M84 574 C105 538, 128 592, 152 556 C174 532, 198 584, 232 558 C252 544, 274 568, 308 552" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="64" y1="594" x2="360" y2="594" stroke="#CBD5E1"/>
+  <text x="64" y="612" font-family="monospace" font-size="11" fill="#475569">TIMESTAMP: 2026-04-26 14:18 GST</text>
+</svg>

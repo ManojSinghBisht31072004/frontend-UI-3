@@ -1,0 +1,6 @@
+{
+  "name": "CargoFlow AI — Intelligent Logistics Automation",
+  "description": "Enterprise AI-powered logistics and supply chain automation platform for document processing, shipment tracking, workflow orchestration, and operations intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 820" fill="none">
+  <rect width="640" height="820" fill="#FFFFFF"/>
+  <rect x="24" y="24" width="592" height="772" rx="4" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="48" y="48" width="544" height="72" rx="4" fill="#F8FAFC"/>
+  <text x="68" y="84" font-family="sans-serif" font-size="22" font-weight="700" fill="#0F172A">COMMERCIAL INVOICE</text>
+  <text x="68" y="106" font-family="monospace" font-size="13" fill="#475569">DOC NO: INV-2026-8841  |  REF: SF-1001</text>
+  <rect x="448" y="64" width="124" height="36" rx="4" fill="#DBEAFE"/>
+  <text x="466" y="87" font-family="sans-serif" font-size="12" font-weight="700" fill="#1D4ED8">ORIGINAL COPY</text>
+
+  <text x="48" y="156" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">SHIPPER / EXPORTER</text>
+  <rect x="48" y="166" width="256" height="92" rx="4" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="64" y="190" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F172A">Shenzhen Precision Electronics</text>
+  <text x="64" y="212" font-family="sans-serif" font-size="12" fill="#475569">88 Industrial Park Rd, Nanshan</text>
+  <text x="64" y="232" font-family="sans-serif" font-size="12" fill="#475569">Shenzhen, Guangdong, CN</text>
+
+  <text x="336" y="156" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">CONSIGNEE / IMPORTER</text>
+  <rect x="336" y="166" width="256" height="92" rx="4" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="352" y="190" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F172A">Global Trade Co. UK Ltd</text>
+  <text x="352" y="212" font-family="sans-serif" font-size="12" fill="#475569">42 Docklands Logistics Way</text>
+  <text x="352" y="232" font-family="sans-serif" font-size="12" fill="#475569">London E14 9AA, United Kingdom</text>
+
+  <rect x="48" y="284" width="544" height="72" rx="4" stroke="#E2E8F0"/>
+  <line x1="229" y1="284" x2="229" y2="356" stroke="#E2E8F0"/>
+  <line x1="410" y1="284" x2="410" y2="356" stroke="#E2E8F0"/>
+  <text x="64" y="308" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">PORT OF LOADING</text>
+  <text x="64" y="334" font-family="sans-serif" font-size="13" font-weight="600" fill="#0F172A">NYC / Newark, US</text>
+  <text x="245" y="308" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">FINAL DESTINATION</text>
+  <text x="245" y="334" font-family="sans-serif" font-size="13" font-weight="600" fill="#0F172A">London Gateway, GB</text>
+  <text x="426" y="308" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">ISSUE DATE</text>
+  <text x="426" y="334" font-family="monospace" font-size="13" font-weight="600" fill="#0F172A">2026-04-18</text>
+
+  <rect x="48" y="384" width="544" height="36" fill="#101C32"/>
+  <text x="64" y="407" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">DESCRIPTION OF GOODS</text>
+  <text x="340" y="407" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">PKGS</text>
+  <text x="420" y="407" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">WEIGHT</text>
+  <text x="512" y="407" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">AMOUNT</text>
+
+  <rect x="48" y="420" width="544" height="52" stroke="#E2E8F0"/>
+  <text x="64" y="451" font-family="sans-serif" font-size="13" fill="#0F172A">Industrial Servo Controllers (HS 8537.10)</text>
+  <text x="344" y="451" font-family="monospace" font-size="13" fill="#0F172A">24</text>
+  <text x="420" y="451" font-family="monospace" font-size="13" fill="#0F172A">1,840 kg</text>
+  <text x="504" y="451" font-family="monospace" font-size="13" fill="#0F172A">$28,450.00</text>
+
+  <rect x="48" y="472" width="544" height="52" stroke="#E2E8F0"/>
+  <text x="64" y="503" font-family="sans-serif" font-size="13" fill="#0F172A">Automated Conveyor Sensors (HS 9031.80)</text>
+  <text x="344" y="503" font-family="monospace" font-size="13" fill="#0F172A">18</text>
+  <text x="420" y="503" font-family="monospace" font-size="13" fill="#0F172A">1,120 kg</text>
+  <text x="504" y="503" font-family="monospace" font-size="13" fill="#0F172A">$19,750.00</text>
+
+  <rect x="336" y="564" width="256" height="110" rx="4" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="356" y="594" font-family="sans-serif" font-size="12" fill="#475569">Total Packages: 42 Cartons</text>
+  <text x="356" y="618" font-family="sans-serif" font-size="12" fill="#475569">Gross Weight: 2,960 kg</text>
+  <line x1="356" y1="632" x2="572" y2="632" stroke="#CBD5E1"/>
+  <text x="356" y="656" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F172A">TOTAL USD:</text>
+  <text x="478" y="656" font-family="monospace" font-size="15" font-weight="700" fill="#2563EB">$48,200.00</text>
+
+  <rect x="48" y="710" width="220" height="56" rx="4" stroke="#94A3B8" stroke-dasharray="4 4"/>
+  <text x="64" y="736" font-family="sans-serif" font-size="11" fill="#64748B">AUTHORIZED EXPORTER STAMP</text>
+  <text x="64" y="754" font-family="monospace" font-size="12" fill="#0F172A">SIGNED: L. CHEN / EXPORT MGR</text>
+</svg>
