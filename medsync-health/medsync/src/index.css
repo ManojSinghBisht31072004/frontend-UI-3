@@ -19,7 +19,12 @@
     min-height: 100vh;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    background: linear-gradient(180deg, #f3f9fd 0%, #f9fcff 36%, #f4f9fd 100%);
+    background-color: #eefaff;
+    background-image: url('/assets/aistudio/image_a3e32ef6.png');
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    background-attachment: fixed;
     color: #0b1f3a;
   }
 

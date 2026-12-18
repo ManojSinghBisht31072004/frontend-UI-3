@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 540" fill="none">
+  <rect width="880" height="540" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect width="190" height="540" rx="18" fill="#0F1121"/>
+  <rect x="172" y="0" width="18" height="540" fill="#0F1121"/>
+  <rect x="24" y="28" width="24" height="24" rx="6" fill="#6338F6"/>
+  <path d="M31 35H41L39.5 38.2H34.5V40.2H39L37.8 43.2H34.5V46.5H31V35Z" fill="#FFFFFF"/>
+  <text x="56" y="45" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Finexa</text>
+  <rect x="16" y="76" width="158" height="34" rx="8" fill="#6338F6"/>
+  <text x="32" y="97" font-family="DM Sans, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">Overview</text>
+  <text x="32" y="136" font-family="DM Sans, sans-serif" font-size="12" fill="#94A3B8">Money Movement</text>
+  <text x="32" y="170" font-family="DM Sans, sans-serif" font-size="12" fill="#94A3B8">Customers</text>
+  <text x="32" y="204" font-family="DM Sans, sans-serif" font-size="12" fill="#94A3B8">Security &amp; Logs</text>
+  <text x="32" y="238" font-family="DM Sans, sans-serif" font-size="12" fill="#94A3B8">Platform &amp; Settings</text>
+  <rect x="190" y="0" width="690" height="56" fill="#FFFFFF"/>
+  <line x1="190" y1="56" x2="880" y2="56" stroke="#E2E8F0"/>
+  <rect x="214" y="14" width="240" height="28" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="228" y="32" font-family="DM Sans, sans-serif" font-size="11" fill="#94A3B8">Search transactions, customers...</text>
+  <rect x="756" y="14" width="100" height="28" rx="6" fill="#6338F6"/>
+  <text x="806" y="32" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">+ New Payment</text>
+  <text x="214" y="92" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Executive Financial Overview</text>
+  <rect x="214" y="114" width="152" height="82" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="228" y="136" font-family="DM Sans, sans-serif" font-size="11" fill="#64748B">Total Revenue</text>
+  <text x="228" y="162" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="700" fill="#0F172A">$1,284,690</text>
+  <text x="228" y="182" font-family="JetBrains Mono, monospace" font-size="10" fill="#16A34A">+12.4% vs 30d</text>
+  <rect x="378" y="114" width="152" height="82" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="392" y="136" font-family="DM Sans, sans-serif" font-size="11" fill="#64748B">Transactions</text>
+  <text x="392" y="162" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="700" fill="#0F172A">48,392</text>
+  <text x="392" y="182" font-family="JetBrains Mono, monospace" font-size="10" fill="#16A34A">+6.7% vs 30d</text>
+  <rect x="542" y="114" width="152" height="82" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="556" y="136" font-family="DM Sans, sans-serif" font-size="11" fill="#64748B">Active Accounts</text>
+  <text x="556" y="162" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="700" fill="#0F172A">12,480</text>
+  <text x="556" y="182" font-family="JetBrains Mono, monospace" font-size="10" fill="#0284C7">+6.1% vs 30d</text>
+  <rect x="706" y="114" width="150" height="82" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="720" y="136" font-family="DM Sans, sans-serif" font-size="11" fill="#64748B">Settlement Rate</text>
+  <text x="720" y="162" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="700" fill="#0F172A">99.8%</text>
+  <text x="720" y="182" font-family="JetBrains Mono, monospace" font-size="10" fill="#16A34A">+0.3% SLA</text>
+  <rect x="214" y="212" width="416" height="298" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="234" y="242" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Transaction Volume</text>
+  <text x="234" y="268" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="700" fill="#0F172A">$5,742,320</text>
+  <defs>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6338F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6338F6" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <path d="M234 445 C290 420 330 432 375 395 C420 358 465 385 510 350 C555 315 585 330 610 295 L610 470 L234 470 Z" fill="url(#areaGrad)"/>
+  <path d="M234 445 C290 420 330 432 375 395 C420 358 465 385 510 350 C555 315 585 330 610 295" stroke="#6338F6" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="610" cy="295" r="5" fill="#6338F6" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="644" y="212" width="212" height="298" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="664" y="242" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Payment Rails</text>
+  <circle cx="750" cy="340" r="54" stroke="#E2E8F0" stroke-width="18"/>
+  <circle cx="750" cy="340" r="54" stroke="#6338F6" stroke-width="18" stroke-dasharray="190 340" stroke-linecap="round"/>
+  <circle cx="750" cy="340" r="54" stroke="#0284C7" stroke-width="18" stroke-dasharray="82 340" stroke-dashoffset="-195"/>
+  <circle cx="750" cy="340" r="54" stroke="#16A34A" stroke-width="18" stroke-dasharray="42 340" stroke-dashoffset="-282"/>
+  <text x="750" y="337" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700" fill="#0F172A">48,392</text>
+  <text x="750" y="354" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="10" fill="#64748B">Transactions</text>
+  <text x="664" y="438" font-family="DM Sans, sans-serif" font-size="11" fill="#334155">Card Payments · 56%</text>
+  <text x="664" y="460" font-family="DM Sans, sans-serif" font-size="11" fill="#334155">Bank Transfer · 24%</text>
+  <text x="664" y="482" font-family="DM Sans, sans-serif" font-size="11" fill="#334155">Wallets &amp; Instant · 20%</text>
+</svg>
