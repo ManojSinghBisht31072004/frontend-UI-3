@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" fill="none">
+  <rect width="480" height="220" rx="12" fill="#F8FAFC" stroke="#E5E7EB" />
+  <text x="20" y="28" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#475569">Thin Convex Lens — Ray Diagram (f = 15 cm)</text>
+  <!-- Principal axis -->
+  <line x1="30" y1="125" x2="450" y2="125" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4" />
+  <!-- Convex lens -->
+  <path d="M240 48 Q258 125 240 200 Q222 125 240 48 Z" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2" />
+  <!-- Focal points -->
+  <circle cx="170" cy="125" r="3" fill="#4F46E5" />
+  <text x="170" y="143" text-anchor="middle" font-family="monospace" font-size="11" fill="#4F46E5">F1</text>
+  <circle cx="100" cy="125" r="3" fill="#4F46E5" />
+  <text x="100" y="143" text-anchor="middle" font-family="monospace" font-size="11" fill="#4F46E5">2F1</text>
+  <circle cx="310" cy="125" r="3" fill="#4F46E5" />
+  <text x="310" y="143" text-anchor="middle" font-family="monospace" font-size="11" fill="#4F46E5">F2</text>
+  <circle cx="380" cy="125" r="3" fill="#4F46E5" />
+  <text x="380" y="143" text-anchor="middle" font-family="monospace" font-size="11" fill="#4F46E5">2F2</text>
+  <!-- Object arrow at 30 cm (2F1) -->
+  <line x1="100" y1="125" x2="100" y2="75" stroke="#172033" stroke-width="2.5" />
+  <polygon points="100,70 95,80 105,80" fill="#172033" />
+  <text x="86" y="74" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#172033">Object</text>
+  <!-- Rays -->
+  <path d="M100 75 L240 75 L380 175" stroke="#4F46E5" stroke-width="1.8" />
+  <path d="M100 75 L380 175" stroke="#16A34A" stroke-width="1.8" />
+  <!-- Image arrow at 2F2 -->
+  <line x1="380" y1="125" x2="380" y2="175" stroke="#DC2626" stroke-width="2.5" />
+  <polygon points="380,180 375,170 385,170" fill="#DC2626" />
+  <text x="394" y="175" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#DC2626">Image</text>
+</svg>

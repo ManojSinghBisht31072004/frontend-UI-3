@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="760" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECFDF5" />
+      <stop offset="50%" stop-color="#F0F9FF" />
+      <stop offset="100%" stop-color="#FDF4FF" />
+    </linearGradient>
+    <linearGradient id="cytoGrad" x1="250" y1="35" x2="500" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCFCE7" />
+      <stop offset="100%" stop-color="#BBF7D0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="260" rx="14" fill="url(#bgGrad)" stroke="#E2E8F0" />
+
+  <!-- Decorative DNA helix right -->
+  <path d="M620 18 C645 48, 685 48, 705 78 C725 108, 665 128, 690 158 C710 182, 745 190, 755 210" stroke="#A855F7" stroke-width="3" stroke-linecap="round" opacity="0.55" />
+  <path d="M655 12 C630 42, 665 68, 645 98 C625 128, 695 148, 675 178 C655 202, 710 218, 735 235" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" opacity="0.55" />
+  <line x1="636" y1="34" x2="664" y2="42" stroke="#EC4899" stroke-width="2" opacity="0.5" />
+  <line x1="654" y1="62" x2="688" y2="68" stroke="#10B981" stroke-width="2" opacity="0.5" />
+  <line x1="646" y1="96" x2="692" y2="96" stroke="#F59E0B" stroke-width="2" opacity="0.5" />
+  <line x1="656" y1="138" x2="688" y2="144" stroke="#6366F1" stroke-width="2" opacity="0.5" />
+
+  <!-- Decorative leaves left -->
+  <path d="M40 120 C20 85, 55 55, 92 72 C95 105, 65 130, 40 120 Z" fill="#86EFAC" stroke="#16A34A" stroke-width="1.5" opacity="0.8" />
+  <path d="M42 118 L86 78" stroke="#15803D" stroke-width="1.5" />
+  <path d="M35 210 C15 180, 45 150, 78 165 C80 192, 58 215, 35 210 Z" fill="#BBF7D0" stroke="#16A34A" stroke-width="1.5" opacity="0.75" />
+
+  <!-- Main Cell Membrane -->
+  <ellipse cx="380" cy="128" rx="145" ry="92" fill="url(#cytoGrad)" stroke="#16A34A" stroke-width="4" />
+  <ellipse cx="380" cy="128" rx="137" ry="84" fill="#F0FDF4" stroke="#4ADE80" stroke-width="1.5" />
+
+  <!-- Nucleus -->
+  <circle cx="380" cy="122" r="34" fill="#DDD6FE" stroke="#7C3AED" stroke-width="2.5" />
+  <circle cx="380" cy="122" r="14" fill="#A855F7" opacity="0.85" />
+  <!-- Endoplasmic Reticulum folds -->
+  <path d="M340 112 C332 132, 344 152, 368 158" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" fill="none" />
+  <path d="M332 118 C324 140, 338 164, 364 170" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" fill="none" />
+
+  <!-- Mitochondria 1 (top-left) -->
+  <g transform="translate(295 82) rotate(-25)">
+    <rect x="-24" y="-11" width="48" height="22" rx="11" fill="#FED7AA" stroke="#EA580C" stroke-width="2" />
+    <path d="M-16 0 C-10 -6, -4 6, 2 0 C8 -6, 14 6, 18 0" stroke="#C2410C" stroke-width="1.8" fill="none" />
+  </g>
+  <!-- Mitochondria 2 (top-right) -->
+  <g transform="translate(462 84) rotate(22)">
+    <rect x="-22" y="-10" width="44" height="20" rx="10" fill="#FED7AA" stroke="#EA580C" stroke-width="2" />
+    <path d="M-14 0 C-9 -5, -3 5, 3 0 C9 -5, 13 5, 16 0" stroke="#C2410C" stroke-width="1.8" fill="none" />
+  </g>
+
+  <!-- Golgi Apparatus -->
+  <g transform="translate(458 148) rotate(-12)">
+    <path d="M-22 -8 Q0 -2 22 -8" stroke="#EC4899" stroke-width="3" stroke-linecap="round" fill="none" />
+    <path d="M-26 0 Q0 6 26 0" stroke="#F472B6" stroke-width="3" stroke-linecap="round" fill="none" />
+    <path d="M-20 8 Q0 14 20 8" stroke="#EC4899" stroke-width="3" stroke-linecap="round" fill="none" />
+  </g>
+
+  <!-- Vacuole & Ribosomes -->
+  <ellipse cx="305" cy="158" rx="22" ry="13" fill="#BFDBFE" stroke="#2563EB" stroke-width="1.8" />
+  <circle cx="426" cy="112" r="3" fill="#4F46E5" />
+  <circle cx="434" cy="122" r="3" fill="#4F46E5" />
+  <circle cx="424" cy="134" r="3" fill="#4F46E5" />
+  <circle cx="348" cy="76" r="3" fill="#4F46E5" />
+
+  <!-- Labels & Callout Lines -->
+  <line x1="408" y1="98" x2="495" y2="48" stroke="#475569" stroke-width="1.2" />
+  <text x="502" y="51" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1E293B">Nucleus</text>
+
+  <line x1="482" y1="84" x2="545" y2="84" stroke="#475569" stroke-width="1.2" />
+  <text x="552" y="88" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#C2410C">Mitochondria</text>
+
+  <line x1="436" y1="122" x2="545" y2="122" stroke="#475569" stroke-width="1.2" />
+  <text x="552" y="126" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#4F46E5">Ribosomes</text>
+
+  <line x1="482" y1="152" x2="545" y2="162" stroke="#475569" stroke-width="1.2" />
+  <text x="552" y="166" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#BE185D">Golgi Apparatus</text>
+
+  <line x1="274" y1="80" x2="210" y2="56" stroke="#475569" stroke-width="1.2" />
+  <text x="122" y="58" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#C2410C">Mitochondria</text>
+
+  <line x1="334" y1="142" x2="210" y2="142" stroke="#475569" stroke-width="1.2" />
+  <text x="108" y="146" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1D4ED8">Endoplasmic Reticulum</text>
+
+  <line x1="284" y1="162" x2="210" y2="188" stroke="#475569" stroke-width="1.2" />
+  <text x="150" y="192" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#15803D">Vacuole</text>
+
+  <text x="380" y="244" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#475569">
+    Diagram: Eukaryotic Cell &amp; Organelle Architecture
+  </text>
+</svg>

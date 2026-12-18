@@ -1,0 +1,6 @@
+{
+  "name": "MockTest Pro",
+  "description": "Online examination and practice platform for structured multiple-choice mock tests, timed test delivery, teacher question management, and administrative curriculum control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
