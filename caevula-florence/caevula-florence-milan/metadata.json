@@ -1,0 +1,6 @@
+{
+  "name": "CAEVULA — Florence & Milan",
+  "description": "Quiet luxury fashion and leather goods storefront crafted in Florence and Milan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
