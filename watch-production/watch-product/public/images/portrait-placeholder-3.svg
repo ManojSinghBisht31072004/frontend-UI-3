@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" width="900" height="1120">
+  <defs>
+    <radialGradient id="g" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#4A443A"/>
+      <stop offset="55%" stop-color="#20201E"/>
+      <stop offset="100%" stop-color="#10100F"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="1120" fill="url(#g)"/>
+  <path d="M195 1120 C215 815 295 690 455 690 C615 690 695 815 715 1120 Z" fill="#0D0D0C"/>
+  <ellipse cx="455" cy="458" rx="120" ry="152" fill="#0D0D0C"/>
+  <path d="M350 388 C330 452 344 526 382 578" fill="none" stroke="#EAE1D0" stroke-opacity="0.34" stroke-width="2.5"/>
+  <rect x="48" y="48" width="804" height="1024" fill="none" stroke="#F4F1EA" stroke-opacity="0.1"/>
+  <rect width="900" height="1120" filter="url(#grain)"/>
+  <text x="80" y="1032" fill="#F4F1EA" opacity="0.52" font-family="system-ui, sans-serif" font-size="11" letter-spacing="4">PORTRAIT SLOT · REPLACE</text>
+</svg>

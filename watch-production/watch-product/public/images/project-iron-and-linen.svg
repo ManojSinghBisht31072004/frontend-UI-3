@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#352E26"/>
+      <stop offset="50%" stop-color="#1D1B18"/>
+      <stop offset="100%" stop-color="#0E0D0C"/>
+    </linearGradient>
+    <linearGradient id="drape1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B0A09" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#927B5D" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1A1815" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#base)"/>
+  <!-- Sculptural linen drape folds in chiaroscuro -->
+  <path d="M0 0 C220 220 140 580 320 900 L0 900 Z" fill="url(#drape1)"/>
+  <path d="M280 0 C500 280 420 560 660 900 L310 900 C180 610 260 320 120 0 Z" fill="#C9BA9F" opacity="0.22"/>
+  <path d="M560 0 C790 250 700 590 950 900 L640 900 C460 610 530 280 380 0 Z" fill="url(#drape1)" opacity="0.88"/>
+  <path d="M840 0 C1060 280 980 600 1200 840 L1200 900 L930 900 C740 580 820 290 660 0 Z" fill="#927B5D" opacity="0.18"/>
+  <rect width="1200" height="900" filter="url(#grain)"/>
+  <text x="52" y="848" fill="#F4F1EA" opacity="0.62" font-family="system-ui, sans-serif" font-size="12" letter-spacing="4">ATELIER STUDY · SAMPLE 05</text>
+</svg>

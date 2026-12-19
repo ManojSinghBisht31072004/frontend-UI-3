@@ -1,0 +1,36 @@
+export const APP_CONFIG = {
+  brandName: '4TH WATCH PRODUCTIONS',
+  shortMark: '4TH WATCH',
+  positioning: 'Stories Worth Watching. Productions Worth Remembering.',
+  supportingLine: 'Independent vision. Creative collaboration. Exceptional storytelling.',
+  contactEmail: import.meta.env.VITE_CONTACT_EMAIL || 'studio@example.com',
+  siteUrl: import.meta.env.VITE_SITE_URL || 'https://example.com',
+  wpApiUrl: import.meta.env.VITE_WP_API_URL || '',
+  social: {
+    instagram: 'https://instagram.com',
+    vimeo: 'https://vimeo.com',
+  },
+  navItems: [
+    { label: 'Work', path: '/work' },
+    { label: 'About', path: '/about' },
+    { label: 'People', path: '/people' },
+    { label: 'Contact', path: '/contact' },
+  ],
+  projectCategories: [
+    'All',
+    'Film & Television',
+    'Commercial',
+    'Documentary',
+    'Music & Entertainment',
+    'Branded Content',
+    'Creative Campaigns',
+  ] as const,
+  personRoles: [
+    'All',
+    'Director',
+    'Producer',
+    'Cinematographer',
+    'Editor & Post',
+    'Featured Talent',
+  ] as const,
+} as const;

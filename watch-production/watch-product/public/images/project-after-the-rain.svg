@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111316"/>
+      <stop offset="56%" stop-color="#1E1F21"/>
+      <stop offset="100%" stop-color="#0D0D0D"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="50%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#E4C99E" stop-opacity="0.58"/>
+      <stop offset="40%" stop-color="#927B5D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#141414" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.065"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#night)"/>
+  <rect width="1200" height="900" fill="url(#lamp)"/>
+  <!-- Flanking nocturnal building facades -->
+  <polygon points="0,0 430,290 430,610 0,900" fill="#121211"/>
+  <polygon points="1200,0 770,290 770,610 1200,900" fill="#141412"/>
+  <!-- Wet street perspective reflections -->
+  <g fill="#D8BC92" opacity="0.22">
+    <rect x="560" y="610" width="80" height="290"/>
+    <rect x="520" y="640" width="160" height="3" opacity="0.6"/>
+    <rect x="490" y="690" width="220" height="2" opacity="0.45"/>
+    <rect x="460" y="756" width="280" height="2" opacity="0.35"/>
+    <rect x="420" y="830" width="360" height="2" opacity="0.28"/>
+  </g>
+  <!-- Distant streetlamp halo -->
+  <circle cx="600" cy="360" r="10" fill="#F6E5C6"/>
+  <line x1="600" y1="370" x2="600" y2="575" stroke="#0C0C0B" stroke-width="4"/>
+  <!-- Fine diagonal rain streaks -->
+  <g stroke="#F4F1EA" stroke-opacity="0.1" stroke-width="1">
+    <line x1="180" y1="60" x2="140" y2="260"/>
+    <line x1="420" y1="120" x2="375" y2="340"/>
+    <line x1="690" y1="40" x2="650" y2="240"/>
+    <line x1="940" y1="150" x2="900" y2="380"/>
+    <line x1="290" y1="460" x2="240" y2="710"/>
+    <line x1="880" y1="490" x2="830" y2="740"/>
+  </g>
+  <rect width="1200" height="900" filter="url(#grain)"/>
+  <text x="52" y="848" fill="#F4F1EA" opacity="0.62" font-family="system-ui, sans-serif" font-size="12" letter-spacing="4">NOCTURNAL FRAME · SAMPLE 06</text>
+</svg>

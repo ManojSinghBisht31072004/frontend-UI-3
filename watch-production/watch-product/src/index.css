@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF9F6;
+    color: #141414;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Cormorant Garamond', Georgia, Cambria, serif;
+    text-wrap: balance;
+  }
+}
+
+.editorial-rule {
+  height: 1px;
+  background-color: currentColor;
+  opacity: 0.16;
+}
+
+.tabular-figures {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle cinematic film grain overlay strictly for photographic surfaces */
+.film-scrim-hero {
+  background: linear-gradient(
+    90deg,
+    rgba(20, 20, 20, 0.86) 0%,
+    rgba(20, 20, 20, 0.62) 42%,
+    rgba(20, 20, 20, 0.25) 74%,
+    rgba(20, 20, 20, 0.45) 100%
+  );
+}
+
+.film-scrim-bottom {
+  background: linear-gradient(
+    180deg,
+    rgba(20, 20, 20, 0.48) 0%,
+    rgba(20, 20, 20, 0) 28%,
+    rgba(20, 20, 20, 0) 64%,
+    rgba(20, 20, 20, 0.82) 100%
+  );
+}
+
+/* Gentle reveal transition obeying prefers-reduced-motion */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 700ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal-item,
+  .reveal-item.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
