@@ -1,0 +1,6 @@
+{
+  "name": "Escape Jiu Jitsu Retreat Co.",
+  "description": "Luxury international Jiu-Jitsu and lifestyle retreats. Inaugural retreat at Hotel Komune, Keramas, Bali, Indonesia in November 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
