@@ -1,18 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ivory: #F9F7F3;
-  --color-alabaster: #F2EDE4;
-  --color-linen: #EAE3D7;
-  --color-sand: #D8CFC0;
-  --color-rule: #E2DBD0;
-  --color-stone: #5B564D;
-  --color-stone-light: #7A7368;
-  --color-charcoal: #1D1C19;
-  --color-obsidian: #161513;
-  --color-olive: #4E5A47;
-  --color-olive-hover: #3F4939;
-  --color-earth: #8C674E;
+  --color-ivory: #F8F5EE;
+  --color-alabaster: #EDE8DC;
+  --color-linen: #E5DEC9;
+  --color-sand: #D5CBB7;
+  --color-bronze: #A89068;
+  --color-bronze-dark: #8C7550;
+  --color-olive-deep: #2C2A22;
+  --color-olive-surface: #3D3A2F;
+  --color-stone: #5B564C;
+  --color-charcoal: #1A1916;
+  --color-obsidian: #131210;
 
   --font-serif: "Cormorant Garamond", "Baskerville", "Georgia", serif;
   --font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
@@ -21,8 +20,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #F9F7F3;
-    color: #1D1C19;
+    background-color: #F8F5EE;
+    color: #1A1916;
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -30,8 +29,8 @@
 
   body {
     overflow-x: hidden;
-    background-color: #F9F7F3;
-    color: #1D1C19;
+    background-color: #F8F5EE;
+    color: #1A1916;
   }
 
   h1, h2, h3, .font-display {
@@ -47,7 +46,7 @@
 /* Subtle editorial scroll reveal animations */
 .reveal {
   opacity: 0;
-  transform: translateY(18px);
+  transform: translateY(16px);
   transition: opacity 720ms cubic-bezier(0.16, 1, 0.3, 1),
               transform 720ms cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform;
@@ -59,21 +58,21 @@
 }
 
 .reveal-delay-1 {
-  transition-delay: 90ms;
+  transition-delay: 85ms;
 }
 
 .reveal-delay-2 {
-  transition-delay: 180ms;
+  transition-delay: 170ms;
 }
 
 .reveal-delay-3 {
-  transition-delay: 270ms;
+  transition-delay: 255ms;
 }
 
 @keyframes heroFadeUp {
   from {
     opacity: 0;
-    transform: translateY(16px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
@@ -82,28 +81,28 @@
 }
 
 .hero-enter {
-  animation: heroFadeUp 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation: heroFadeUp 880ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 .hero-enter-delay-1 {
-  animation: heroFadeUp 900ms cubic-bezier(0.16, 1, 0.3, 1) 140ms both;
+  animation: heroFadeUp 880ms cubic-bezier(0.16, 1, 0.3, 1) 130ms both;
 }
 
 .hero-enter-delay-2 {
-  animation: heroFadeUp 900ms cubic-bezier(0.16, 1, 0.3, 1) 280ms both;
+  animation: heroFadeUp 880ms cubic-bezier(0.16, 1, 0.3, 1) 260ms both;
 }
 
 .hero-enter-delay-3 {
-  animation: heroFadeUp 900ms cubic-bezier(0.16, 1, 0.3, 1) 420ms both;
+  animation: heroFadeUp 880ms cubic-bezier(0.16, 1, 0.3, 1) 390ms both;
 }
 
 @keyframes scrollCue {
   0%, 100% {
     transform: translateY(0);
-    opacity: 0.7;
+    opacity: 0.72;
   }
   50% {
-    transform: translateY(6px);
+    transform: translateY(5px);
     opacity: 1;
   }
 }
@@ -117,7 +116,7 @@
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.45rem;
 }
 
 .editorial-link::after {
@@ -131,7 +130,7 @@
   transform: scaleX(0.35);
   transform-origin: left;
   opacity: 0.55;
-  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1), opacity 280ms ease;
+  transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1), opacity 260ms ease;
 }
 
 .editorial-link:hover::after {
@@ -139,11 +138,11 @@
   opacity: 1;
 }
 
-/* Subtle accordion height transition via CSS grid */
+/* Smooth accordion height transition via CSS grid */
 .accordion-panel {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition: grid-template-rows 300ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .accordion-panel[data-open="true"] {
@@ -154,7 +153,6 @@
   overflow: hidden;
 }
 
-/* Respect reduced motion preferences */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

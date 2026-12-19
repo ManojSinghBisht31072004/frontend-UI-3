@@ -37,110 +37,54 @@ export function GalleryMosaic({ items, compactStrip = false }: GalleryMosaicProp
   return (
     <>
       {compactStrip ? (
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-12">
-          {items[0] && (
+        <div className="grid grid-cols-2 gap-3.5 sm:grid-cols-3 lg:grid-cols-6 lg:gap-4">
+          {items.map((item, idx) => (
             <button
+              key={item.id}
               type="button"
-              onClick={() => setSelectedIndex(0)}
-              className="group overflow-hidden rounded-xl text-left focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#1D1C19] sm:col-span-2 lg:col-span-4"
+              onClick={() => setSelectedIndex(idx)}
+              className="group overflow-hidden rounded-xl text-left focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#1A1916]"
             >
               <EditorialImage
-                src={items[0].image}
-                alt={items[0].imageAlt}
-                aspectClassName="aspect-[16/11] lg:h-[260px] lg:aspect-auto"
-                objectPosition={items[0].imagePosition}
-                scaleClassName={items[0].imageScale}
-                fallbackTitle={items[0].title}
+                src={item.image}
+                alt={item.imageAlt}
+                aspectClassName={idx === 0 ? 'aspect-[4/3] sm:aspect-[4/4.2]' : 'aspect-[4/4.2]'}
+                objectPosition={item.imagePosition}
+                scaleClassName={item.imageScale}
+                fallbackTitle={item.title}
               />
             </button>
-          )}
-          {items[1] && (
-            <button
-              type="button"
-              onClick={() => setSelectedIndex(1)}
-              className="group overflow-hidden rounded-xl text-left focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#1D1C19] lg:col-span-2"
-            >
-              <EditorialImage
-                src={items[1].image}
-                alt={items[1].imageAlt}
-                aspectClassName="aspect-[4/3] lg:h-[260px] lg:aspect-auto"
-                objectPosition={items[1].imagePosition}
-                scaleClassName={items[1].imageScale}
-                fallbackTitle={items[1].title}
-              />
-            </button>
-          )}
-          {items[2] && (
-            <button
-              type="button"
-              onClick={() => setSelectedIndex(2)}
-              className="group overflow-hidden rounded-xl text-left focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#1D1C19] lg:col-span-3"
-            >
-              <EditorialImage
-                src={items[2].image}
-                alt={items[2].imageAlt}
-                aspectClassName="aspect-[4/3] lg:h-[260px] lg:aspect-auto"
-                objectPosition={items[2].imagePosition}
-                scaleClassName={items[2].imageScale}
-                fallbackTitle={items[2].title}
-              />
-            </button>
-          )}
-          {items[3] && (
-            <button
-              type="button"
-              onClick={() => setSelectedIndex(3)}
-              className="group overflow-hidden rounded-xl text-left focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#1D1C19] sm:col-span-2 lg:col-span-3"
-            >
-              <EditorialImage
-                src={items[3].image}
-                alt={items[3].imageAlt}
-                aspectClassName="aspect-[4/3] lg:h-[260px] lg:aspect-auto"
-                objectPosition={items[3].imagePosition}
-                scaleClassName={items[3].imageScale}
-                fallbackTitle={items[3].title}
-              />
-            </button>
-          )}
+          ))}
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-12 md:gap-6">
-          {items.map((item, idx) => {
-            const isWide = item.span === 'wide';
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => setSelectedIndex(idx)}
-                className={`group block text-left focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#1D1C19] ${
-                  isWide ? 'md:col-span-7' : 'md:col-span-5'
-                }`}
-              >
-                <div className="overflow-hidden rounded-xl">
-                  <EditorialImage
-                    src={item.image}
-                    alt={item.imageAlt}
-                    aspectClassName={
-                      isWide
-                        ? 'aspect-[16/10]'
-                        : 'aspect-[4/3] md:aspect-auto md:h-full md:min-h-[340px]'
-                    }
-                    objectPosition={item.imagePosition}
-                    scaleClassName={item.imageScale}
-                    fallbackTitle={item.title}
-                  />
-                </div>
-                <div className="mt-3 flex items-baseline justify-between gap-4">
-                  <p className="font-display text-[20px] font-medium leading-snug text-[#1D1C19]">
-                    {item.title}
-                  </p>
-                  <span className="shrink-0 whitespace-nowrap text-[12px] tracking-[0.04em] text-[#7A7368]">
-                    {item.category}
-                  </span>
-                </div>
-              </button>
-            );
-          })}
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map((item, idx) => (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => setSelectedIndex(idx)}
+              className="group block text-left focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#1A1916]"
+            >
+              <div className="overflow-hidden rounded-xl">
+                <EditorialImage
+                  src={item.image}
+                  alt={item.imageAlt}
+                  aspectClassName="aspect-[4/3]"
+                  objectPosition={item.imagePosition}
+                  scaleClassName={item.imageScale}
+                  fallbackTitle={item.title}
+                />
+              </div>
+              <div className="mt-3 flex items-baseline justify-between gap-4">
+                <p className="font-display text-[20px] font-medium leading-snug text-[#1A1916]">
+                  {item.title}
+                </p>
+                <span className="shrink-0 whitespace-nowrap text-[12px] tracking-[0.04em] text-[#7A7366]">
+                  {item.category}
+                </span>
+              </div>
+            </button>
+          ))}
         </div>
       )}
 
@@ -155,13 +99,13 @@ export function GalleryMosaic({ items, compactStrip = false }: GalleryMosaicProp
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative flex w-full max-w-5xl flex-col gap-5"
+            className="relative flex w-full max-w-4xl flex-col gap-5"
           >
             <div className="flex items-center justify-between text-[#F5F1EA]">
               <div className="text-[12px] tracking-[0.14em] uppercase text-[#C9C1B4]">
                 {activeItem.category} ·{' '}
                 <span className="tabular-nums">
-                  0{selectedIndex + 1} / 0{items.length}
+                  {String(selectedIndex + 1).padStart(2, '0')} / {String(items.length).padStart(2, '0')}
                 </span>
               </div>
               <button
@@ -180,7 +124,7 @@ export function GalleryMosaic({ items, compactStrip = false }: GalleryMosaicProp
                 alt={activeItem.imageAlt}
                 referrerPolicy="no-referrer"
                 style={{ objectPosition: activeItem.imagePosition ?? 'center center' }}
-                className={`max-h-[70vh] w-full object-cover ${activeItem.imageScale ?? ''}`}
+                className={`max-h-[68vh] w-full object-contain ${activeItem.imageScale ?? ''}`}
               />
             </div>
 

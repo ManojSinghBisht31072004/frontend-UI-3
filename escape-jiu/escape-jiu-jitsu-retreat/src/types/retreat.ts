@@ -70,6 +70,8 @@ export interface ItineraryDay {
 export interface HostProfile {
   id: string;
   monogram: string;
+  image?: string;
+  imageAlt?: string;
   name: string;
   role: string;
   statusLabel: string;
@@ -82,7 +84,7 @@ export interface HostProfile {
 export interface GalleryItem {
   id: string;
   title: string;
-  category: 'Coast & Surf' | 'Resort Life' | 'Suite & Calm' | 'On the Mat';
+  category: 'Coast & Surf' | 'Resort Life' | 'Suite & Calm' | 'On the Mat' | 'Community' | 'Garden';
   caption: string;
   image: string;
   imageAlt: string;

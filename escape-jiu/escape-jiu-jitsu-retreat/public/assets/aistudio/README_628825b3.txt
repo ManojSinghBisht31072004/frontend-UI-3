@@ -1,0 +1,18 @@
+ESCAPE WEBSITE — EXTRACTED IMAGE ASSETS
+
+22 individual photo crops extracted from the uploaded visual reference board.
+Files are numbered and named by the website section / image subject.
+
+Suggested usage:
+- 01: hero background
+- 02–04: The Sanctuary
+- 05–08: The Four Pillars
+- 09–10: Philosophy
+- 11–13: Accommodations
+- 14–17: Hosts / garden
+- 18–22: Community Gallery
+
+These are crops of the images visible in your reference screenshot, not the original
+full-resolution source photographs. Some screenshot scaling/compression and rounded
+corners may remain. For a production site, replace with licensed original photos
+where possible.

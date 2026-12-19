@@ -17,30 +17,30 @@ export function PageHero({
 }: PageHeroProps) {
   if (image) {
     return (
-      <section className="relative flex min-h-[54vh] items-end overflow-hidden bg-[#1D1C19] pt-28 pb-16 md:min-h-[60vh] md:pb-20">
+      <section className="relative flex min-h-[56vh] items-end overflow-hidden bg-[#23211B] pt-32 pb-16 md:min-h-[62vh] md:pb-20">
         <img
           src={image}
           alt={imageAlt}
           loading="eager"
           referrerPolicy="no-referrer"
-          className="absolute inset-0 h-full w-full object-cover opacity-78"
+          className="absolute inset-0 h-full w-full object-cover opacity-72"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-[#161513]/85 via-[#161513]/45 to-[#161513]/30"
+          className="absolute inset-0 bg-gradient-to-t from-[#191812]/88 via-[#23211B]/45 to-[#191812]/35"
         />
-        <div className="relative z-10 mx-auto w-full max-w-[1380px] px-6 md:px-10 lg:px-14">
-          <p className="text-[12px] font-medium tracking-[0.16em] uppercase text-[#E2DBD0]">
+        <div className="relative z-10 mx-auto w-full max-w-[1320px] px-6 md:px-10 lg:px-12">
+          <p className="text-[11px] font-medium tracking-[0.22em] uppercase text-[#D8C6A5]">
             {eyebrow}
           </p>
-          <h1 className="mt-4 max-w-3xl font-display text-[clamp(2.5rem,5vw,4.25rem)] leading-[1.04] font-normal text-[#F9F7F3]">
+          <h1 className="mt-4 max-w-3xl font-display text-[clamp(2.6rem,5vw,4.35rem)] leading-[1.03] font-normal tracking-[-0.015em] text-[#F8F5EE]">
             {title}
           </h1>
-          <p className="mt-5 max-w-2xl text-[15px] leading-[1.7] text-[#F5F1EA]/85 md:text-[17px]">
+          <p className="mt-5 max-w-2xl text-[15px] leading-[1.72] text-[#F0EAE0]/88 md:text-[17px]">
             {description}
           </p>
           {meta && (
-            <p className="mt-6 text-[12px] tracking-[0.12em] uppercase text-[#D8CFC0]">
+            <p className="mt-6 text-[11px] tracking-[0.16em] uppercase text-[#D8C6A5]/85">
               {meta}
             </p>
           )}
@@ -50,19 +50,19 @@ export function PageHero({
   }
 
   return (
-    <section className="border-b border-[#E2DBD0] bg-[#F2EDE4] pt-36 pb-16 md:pt-44 md:pb-20">
-      <div className="mx-auto max-w-[1380px] px-6 md:px-10 lg:px-14">
-        <p className="text-[12px] font-medium tracking-[0.16em] uppercase text-[#8C674E]">
+    <section className="border-b border-[#E5DEC9] bg-[#EDE8DC] pt-36 pb-16 md:pt-44 md:pb-20">
+      <div className="mx-auto max-w-[1320px] px-6 md:px-10 lg:px-12">
+        <p className="text-[11px] font-medium tracking-[0.22em] uppercase text-[#8C7550]">
           {eyebrow}
         </p>
-        <h1 className="mt-4 max-w-3xl font-display text-[clamp(2.5rem,4.8vw,4rem)] leading-[1.05] font-normal text-[#1D1C19]">
+        <h1 className="mt-4 max-w-3xl font-display text-[clamp(2.5rem,4.8vw,4.1rem)] leading-[1.04] font-normal tracking-[-0.015em] text-[#1A1916]">
           {title}
         </h1>
-        <p className="mt-5 max-w-2xl text-[15px] leading-[1.7] text-[#5B564D] md:text-[17px]">
+        <p className="mt-5 max-w-2xl text-[15px] leading-[1.72] text-[#5B564C] md:text-[17px]">
           {description}
         </p>
         {meta && (
-          <p className="mt-6 text-[12px] tracking-[0.12em] uppercase text-[#7A7368]">
+          <p className="mt-6 text-[11px] tracking-[0.16em] uppercase text-[#7A7366]">
             {meta}
           </p>
         )}
