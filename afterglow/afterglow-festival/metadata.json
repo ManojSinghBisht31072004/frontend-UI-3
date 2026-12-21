@@ -1,0 +1,6 @@
+{
+  "name": "AFTERGLOW FESTIVAL",
+  "description": "Mobile-first multi-day music festival website prototype featuring an interactive timetable, local My Night schedule builder, artist profiles, ticket tiers, and venue guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,68 @@
+import { TicketProduct } from '@/src/types/festival';
+
+export const TICKET_PRODUCTS: TicketProduct[] = [
+  {
+    id: 'early-bird',
+    name: 'Early Bird Weekend',
+    subtitle: 'Full 3-day access · First drop allocation',
+    price: 79,
+    currencySymbol: '$',
+    availabilityLabel: 'Sold out (sample)',
+    status: 'sold-out',
+    features: [
+      'Entry Friday, Saturday & Sunday',
+      'Access to all 4 festival stages',
+      'Digital wristband & QR ticket',
+    ],
+    ctaLabel: 'Join Waitlist',
+  },
+  {
+    id: 'general-admission',
+    name: 'General Admission',
+    subtitle: '3-Day Weekend Pass · First Release',
+    price: 99,
+    currencySymbol: '$',
+    badgeText: 'Most popular',
+    availabilityLabel: '360 remaining (sample)',
+    status: 'available',
+    featured: true,
+    features: [
+      'Full 3-day entry (18–20 September 2027)',
+      'Access to all 4 stages & food village',
+      'Instant digital QR pass (WooCommerce ready)',
+      'Free re-entry until 7:00 PM daily',
+    ],
+    ctaLabel: 'Select Pass',
+  },
+  {
+    id: 'vip-weekend',
+    name: 'VIP Weekend Pass',
+    subtitle: 'Premium access · Elevated viewing',
+    price: 199,
+    currencySymbol: '$',
+    availabilityLabel: 'Limited allocation (sample)',
+    status: 'low',
+    features: [
+      'Fast-track festival entrance lane',
+      'Elevated viewing deck at Main Stage',
+      'Private cocktail bar & luxury restrooms',
+      'Commemorative AFTERGLOW lanyard',
+    ],
+    ctaLabel: 'Select VIP',
+  },
+  {
+    id: 'single-day',
+    name: 'Single Day Pass',
+    subtitle: 'Any one day · Fri, Sat or Sun',
+    price: 69,
+    currencySymbol: '$',
+    availabilityLabel: 'Available (sample)',
+    status: 'available',
+    features: [
+      'Choose Friday, Saturday, or Sunday at checkout',
+      'Full access to all stages on selected day',
+      'Instant mobile ticket delivery',
+    ],
+    ctaLabel: 'Choose Day',
+  },
+];

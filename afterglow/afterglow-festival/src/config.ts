@@ -1,0 +1,31 @@
+export const FESTIVAL_CONFIG = {
+  brandName: 'AFTERGLOW',
+  brandFull: 'AFTERGLOW FESTIVAL',
+  datesLabel: '18–20 September 2027',
+  locationLabel: 'Riverside Fields',
+  locationFull: 'Riverside Fields, Sample Valley (Fictional Demo Venue)',
+  heroHeadlineTop: 'THREE DAYS.',
+  heroHeadlineMid: 'MULTIPLE STAGES.',
+  heroHeadlineAccent: 'ONE UNFORGETTABLE EXPERIENCE.',
+  heroSupporting: 'Discover your sound. Find your stage. Make every moment count.',
+  // Fixed demonstration opening timestamp (18 September 2027, 15:00 local-neutral UTC)
+  openingIsoDate: '2027-09-18T15:00:00Z',
+  storageKey: 'afterglow_festival_my_night_v1',
+  demoNotice: 'Sample festival data · Prototype demonstration',
+  localScheduleNotice: 'Your festival plan stays saved on this device.',
+  contactEmail: 'hello@afterglow-demo.example',
+  pressEmail: 'press@afterglow-demo.example',
+  phoneDisplay: '+44 (0)20 7946 0921 (Sample)',
+  socialLinks: [
+    { label: 'Instagram', href: '#instagram' },
+    { label: 'TikTok', href: '#tiktok' },
+    { label: 'Spotify', href: '#spotify' },
+    { label: 'YouTube', href: '#youtube' },
+  ],
+  firstReleaseStats: {
+    label: 'First Release',
+    totalAvailable: 1200,
+    totalSold: 840,
+    percentSold: 70,
+  },
+} as const;
