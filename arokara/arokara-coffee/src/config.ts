@@ -1,0 +1,32 @@
+export const SITE_CONFIG = {
+  brandName: 'Arokara Coffee',
+  legalNamePlaceholder: '[Insert registered legal entity name]',
+  locationShort: 'Kainantu, Papua New Guinea',
+  locationFull: 'Kainantu, Eastern Highlands Province, Papua New Guinea',
+  coordinates: '6.29° S, 145.86° E',
+  tagline: 'Green coffee bean processing and export from the Eastern Highlands of Papua New Guinea.',
+  contact: {
+    email: '[Insert export business email]',
+    phone: '[Insert business telephone]',
+    officeAddress: '[Insert street address / P.O. Box], Kainantu, Eastern Highlands Province, Papua New Guinea',
+    hours: '[Insert office hours, e.g., Monday – Friday, PGT]',
+    portPlaceholder: '[Insert confirmed port of loading, e.g., Lae]',
+  },
+  images: {
+    heroHighlands: '/images/hero-highlands-kainantu.jpg',
+    cherryHarvest: '/images/editorial-cherry-harvest.jpg',
+    wetMill: '/images/processing-wet-mill.jpg',
+    greenBeans: '/images/green-coffee-beans.jpg',
+    exportSacks: '/images/jute-export-sacks.jpg',
+    highlandsValley: '/images/eastern-highlands-valley.jpg',
+    pngOriginMap: '/images/png-origin-map.jpg',
+  },
+  navItems: [
+    { label: 'Home', to: '/' },
+    { label: 'About Us', to: '/about' },
+    { label: 'Our Coffee', to: '/coffee' },
+    { label: 'Processing', to: '/processing' },
+    { label: 'Exports', to: '/export' },
+  ],
+  copyrightYear: 2026,
+} as const;
