@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F2F0E9"/>
+  <!-- Soft sage park blocks -->
+  <path d="M0 320C95 305 140 340 215 390L215 500H0V320Z" fill="#D5DFCE"/>
+  <path d="M510 0H800V195C735 205 680 180 620 150C560 120 525 75 510 0Z" fill="#DDE5D7"/>
+  <rect x="260" y="75" width="165" height="95" rx="18" fill="#DCE4D6"/>
+  <rect x="520" y="305" width="175" height="115" rx="22" fill="#DCE4D6"/>
+  <!-- Subtle cream blocks -->
+  <rect x="42" y="52" width="145" height="110" rx="14" fill="#FAF9F5"/>
+  <rect x="270" y="245" width="150" height="92" rx="14" fill="#FAF9F5"/>
+  <rect x="520" y="205" width="145" height="68" rx="12" fill="#FAF9F5"/>
+  <!-- Gentle waterway -->
+  <path d="M-20 420C140 440 230 370 365 395C500 420 610 470 820 430" stroke="#C7D7DC" stroke-width="26" stroke-linecap="round"/>
+  <!-- Street grid -->
+  <path d="M-20 205L820 185" stroke="#FFFFFF" stroke-width="20"/>
+  <path d="M-20 355L820 340" stroke="#FFFFFF" stroke-width="14"/>
+  <path d="M225 -20L242 520" stroke="#FFFFFF" stroke-width="20"/>
+  <path d="M475 -20L462 520" stroke="#FFFFFF" stroke-width="16"/>
+  <path d="M695 -20L712 520" stroke="#FFFFFF" stroke-width="12"/>
+  <path d="M105 -20L105 520" stroke="#FFFFFF" stroke-width="8" opacity="0.7"/>
+  <path d="M350 -20L355 520" stroke="#FFFFFF" stroke-width="8" opacity="0.7"/>
+  <path d="M-20 100L820 100" stroke="#FFFFFF" stroke-width="8" opacity="0.65"/>
+  <!-- Subtle tree dots -->
+  <circle cx="315" cy="115" r="14" fill="#BCCBB2"/>
+  <circle cx="348" cy="130" r="10" fill="#A5B69B" opacity="0.75"/>
+  <circle cx="585" cy="355" r="18" fill="#BCCBB2"/>
+  <circle cx="622" cy="368" r="12" fill="#A5B69B" opacity="0.7"/>
+  <circle cx="88" cy="410" r="16" fill="#BCCBB2"/>
+  <circle cx="660" cy="88" r="20" fill="#BCCBB2"/>
+  <!-- Quiet street labels -->
+  <text x="58" y="198" font-family="sans-serif" font-size="13" font-weight="600" fill="#7D857B" letter-spacing="1.2">WILLOWBROOK AVE</text>
+  <text x="530" y="335" font-family="sans-serif" font-size="12" font-weight="600" fill="#7D857B" letter-spacing="1">OAKWOOD PARK</text>
+  <text x="275" y="160" font-family="sans-serif" font-size="12" font-weight="600" fill="#6F806A" letter-spacing="0.8">Meadow Park</text>
+  <!-- Clinic pin halo & marker -->
+  <circle cx="468" cy="192" r="46" fill="#253B32" opacity="0.09"/>
+  <circle cx="468" cy="192" r="26" fill="#F2C7B5" opacity="0.55"/>
+  <path d="M468 140C448.1 140 432 155.8 432 175.3C432 200.5 468 232 468 232C468 232 504 200.5 504 175.3C504 155.8 487.9 140 468 140Z" fill="#253B32"/>
+  <circle cx="468" cy="175" r="13" fill="#FAF9F5"/>
+  <circle cx="468" cy="175" r="5" fill="#A5B69B"/>
+  <!-- Clinic callout card -->
+  <g transform="translate(260, 128)">
+    <rect width="160" height="44" rx="10" fill="#FFFFFF" stroke="#E5E3DC"/>
+    <text x="16" y="21" font-family="sans-serif" font-size="12" font-weight="700" fill="#253B32">PAWCARE Clinic</text>
+    <text x="16" y="35" font-family="sans-serif" font-size="10.5" fill="#5C635E">128 Willowbrook Lane</text>
+  </g>
+</svg>
