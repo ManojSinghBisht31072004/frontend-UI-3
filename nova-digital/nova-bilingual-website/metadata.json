@@ -1,0 +1,6 @@
+{
+  "name": "NOVA DIGITAL — Bilingual Business Website",
+  "description": "A corporate bilingual English (LTR) and Arabic (RTL) website prototype demonstrating seamless directional layout mirroring, Arabic typography, and modern digital services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

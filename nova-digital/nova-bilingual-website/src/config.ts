@@ -1,0 +1,36 @@
+export const APP_CONFIG = {
+  brandName: 'NOVA DIGITAL',
+  brandMarkLight: '/images/logo-mark-light.svg',
+  brandMarkDark: '/images/logo-mark.svg',
+  siteUrl: (import.meta.env.VITE_SITE_URL as string | undefined) || 'https://nova-digital.example.com',
+  contact: {
+    email: 'hello@novadigital.com',
+    phone: '+1 (555) 123-4567',
+    locationEn: '123 Innovation Drive, Global City',
+    locationAr: '123 شارع الابتكار، المدينة العالمية',
+    footerLocationEn: 'Global City, USA',
+    footerLocationAr: 'المدينة العالمية، الولايات المتحدة',
+    hoursEn: 'Mon – Fri · 09:00 – 18:00',
+    hoursAr: 'الاثنين – الجمعة · 09:00 – 18:00',
+  },
+  colors: {
+    navy: '#0B1F3A',
+    blue: '#0F6FFF',
+    lightBg: '#F4F7FC',
+    white: '#FFFFFF',
+    bodyText: '#495568',
+  },
+  images: {
+    heroWorkspace: '/images/hero-workspace.jpg',
+    aboutTeam: '/images/about-team.jpg',
+    projectCorporateWeb: '/images/project-corporate-web.jpg',
+    projectBusinessApp: '/images/project-business-app.jpg',
+    projectEcommerce: '/images/project-ecommerce.jpg',
+  },
+  social: {
+    linkedin: 'https://linkedin.com',
+    twitter: 'https://x.com',
+    youtube: 'https://youtube.com',
+    github: 'https://github.com',
+  },
+} as const;
