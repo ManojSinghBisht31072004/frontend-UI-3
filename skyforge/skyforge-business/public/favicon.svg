@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none">
+  <path d="M18 3L31 10.5V25.5L18 33L5 25.5V10.5L18 3Z" fill="#1D6FF2" />
+  <path d="M18 9L25.5 13.3L18 17.6L10.5 13.3L18 9Z" fill="#FFFFFF" fill-opacity="0.92" />
+  <path d="M18 17.6L25.5 13.3V22L18 26.3V17.6Z" fill="#93C5FD" fill-opacity="0.88" />
+  <path d="M18 17.6L10.5 13.3V22L18 26.3V17.6Z" fill="#3B82F6" fill-opacity="0.95" />
+</svg>

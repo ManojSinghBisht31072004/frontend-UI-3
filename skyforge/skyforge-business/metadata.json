@@ -1,0 +1,6 @@
+{
+  "name": "SKYFORGE — Business & Technology Solutions",
+  "description": "A modern corporate website prototype for SKYFORGE presenting business solutions, engineering services, structured approach, demonstration work, and enquiry workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
