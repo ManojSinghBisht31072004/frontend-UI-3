@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" fill="none">
+  <defs>
+    <linearGradient id="ribbonMain" x1="30" y1="80" x2="640" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7C2A8" stop-opacity="0.45"/>
+      <stop offset="28%" stop-color="#C97349" stop-opacity="0.92"/>
+      <stop offset="52%" stop-color="#F2B88C" stop-opacity="0.95"/>
+      <stop offset="76%" stop-color="#B95D34" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#E3B392" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="ribbonBack" x1="90" y1="320" x2="580" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFB190" stop-opacity="0.4"/>
+      <stop offset="45%" stop-color="#C4683F" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#ECC8AD" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="glowSpot1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE6CE" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#E99A6B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E99A6B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paperGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4EAE1"/>
+    </linearGradient>
+    <linearGradient id="woodStamp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B87A56"/>
+      <stop offset="100%" stop-color="#6B3C24"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient warm halo behind status card -->
+  <ellipse cx="340" cy="215" rx="260" ry="145" fill="#F2D9C6" fill-opacity="0.38"/>
+
+  <!-- Lower sweeping infinity loop back strand -->
+  <path
+    d="M112 248C68 308 112 368 205 362C298 356 362 292 430 198C486 120 554 78 606 112C646 138 638 205 588 228"
+    stroke="url(#ribbonBack)"
+    stroke-width="26"
+    stroke-linecap="round"
+    fill="none"
+    opacity="0.65"
+  />
+
+  <!-- Primary sweeping luminous copper infinity ribbon -->
+  <path
+    d="M64 118C124 88 186 154 252 146C312 138 344 74 404 92C462 110 478 214 556 178C612 152 632 82 574 68C516 54 468 122 414 202C350 296 270 344 176 334C112 327 72 282 104 232"
+    stroke="url(#ribbonMain)"
+    stroke-width="22"
+    stroke-linecap="round"
+    fill="none"
+  />
+
+  <!-- Crisp specular highlight thread along the top curve -->
+  <path
+    d="M84 106C140 86 196 146 260 138C318 130 346 68 408 86C464 102 480 202 554 168"
+    stroke="#FFE5CC"
+    stroke-width="2.4"
+    stroke-linecap="round"
+    fill="none"
+    opacity="0.9"
+  />
+
+  <!-- Subtle glowing energy nodes matching top connectors -->
+  <circle cx="176" cy="112" r="18" fill="url(#glowSpot1)" filter="url(#softGlow)"/>
+  <circle cx="176" cy="112" r="4" fill="#FFF3E6"/>
+
+  <circle cx="348" cy="106" r="16" fill="url(#glowSpot1)" filter="url(#softGlow)"/>
+  <circle cx="348" cy="106" r="3.5" fill="#FFF3E6"/>
+
+  <circle cx="526" cy="94" r="20" fill="url(#glowSpot1)" filter="url(#softGlow)"/>
+  <circle cx="526" cy="94" r="4.5" fill="#FFF3E6"/>
+
+  <!-- Left floating signed document -->
+  <g transform="translate(22 214) rotate(-18)">
+    <rect width="62" height="78" rx="6" fill="url(#paperGrad)" stroke="#E3D2C3" stroke-width="1.2"/>
+    <path d="M12 18h30M12 28h38M12 38h26M12 48h34" stroke="#D2BBA8" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M14 62c6-4 10 3 16-2 4-3 8 2 13-1" stroke="#C4683F" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Subtle faint check square upper left -->
+  <g transform="translate(52 158) rotate(-8)" opacity="0.55">
+    <rect width="26" height="26" rx="5" fill="#FAF1E8" stroke="#E5D1C0" stroke-width="1.2"/>
+    <path d="M7.5 13l4 4 7-7.5" stroke="#D49674" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Right floating certificate paper -->
+  <g transform="translate(596 184) rotate(14)" opacity="0.88">
+    <rect width="54" height="68" rx="5" fill="url(#paperGrad)" stroke="#E3D2C3" stroke-width="1.2"/>
+    <path d="M10 16h24M10 25h34M10 34h28M10 43h20" stroke="#D2BBA8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="38" cy="54" r="5" fill="#F2DCCB" stroke="#C4683F" stroke-width="1.1"/>
+  </g>
+
+  <!-- Bottom right approval document & minimalist rubber stamp -->
+  <g transform="translate(514 274)">
+    <g transform="rotate(-12 40 40)">
+      <rect x="6" y="16" width="84" height="60" rx="5" fill="url(#paperGrad)" stroke="#DFCBB9" stroke-width="1.3"/>
+      <path d="M18 32h44M18 42h52M18 52h32" stroke="#D3BDAB" stroke-width="2.1" stroke-linecap="round"/>
+    </g>
+    <!-- Minimalist wooden stamp -->
+    <g transform="translate(38 -12) rotate(16)">
+      <ellipse cx="22" cy="58" rx="22" ry="7" fill="#5D3520" fill-opacity="0.22"/>
+      <rect x="7" y="47" width="30" height="9" rx="3" fill="url(#woodStamp)"/>
+      <path d="M12 47c0-9 5-16 6-24h8c1 8 6 15 6 24H12Z" fill="url(#woodStamp)"/>
+      <circle cx="22" cy="14" r="10" fill="url(#woodStamp)"/>
+      <ellipse cx="19" cy="11" rx="3.2" ry="2.2" fill="#E3B392" fill-opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- Subtle bottom-center check accent -->
+  <g transform="translate(418 338)" opacity="0.55">
+    <rect width="26" height="26" rx="5" fill="#FAF1E8" stroke="#E5D1C0" stroke-width="1.2"/>
+    <path d="M7.5 13l4 4 7-7.5" stroke="#D49674" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M36 9h28M36 17h20" stroke="#D7C0AD" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 680" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="warmGlowLeft" cx="12%" cy="88%" r="55%">
+      <stop offset="0%" stop-color="#EFC9B1" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#F7E6DA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FCF8F4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warmGlowRight" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#ECC2A8" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#F6E3D5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FCF8F4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="warmGrid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M 72 0 L 0 0 0 72" fill="none" stroke="#C4683F" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="680" fill="#FCF8F4"/>
+  <rect width="1440" height="680" fill="url(#warmGlowLeft)"/>
+  <rect width="1440" height="680" fill="url(#warmGlowRight)"/>
+  <rect x="920" y="0" width="520" height="420" fill="url(#warmGrid)"/>
+</svg>

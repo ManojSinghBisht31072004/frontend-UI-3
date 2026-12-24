@@ -1,0 +1,6 @@
+{
+  "name": "FLOWBRIDGE",
+  "description": "A streamlined European digital application platform for collecting customer forms, previewing authorized external integrations, and tracking PayPal and Wise payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
