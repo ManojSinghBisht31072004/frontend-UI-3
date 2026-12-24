@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#C8ED70" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#15966B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0D2B24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8ED70" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#15966B" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="arrowUp" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#15966B"/>
+      <stop offset="100%" stop-color="#C8ED70"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="148" cy="138" rx="115" ry="56" fill="url(#glow)"/>
+  <ellipse cx="148" cy="168" rx="88" ry="18" stroke="#C8ED70" stroke-opacity="0.55" stroke-width="2"/>
+  <ellipse cx="148" cy="168" rx="108" ry="23" stroke="#15966B" stroke-opacity="0.45" stroke-width="1.2"/>
+
+  <!-- Left glowing glass card -->
+  <rect x="74" y="86" width="58" height="72" rx="10" fill="url(#glassFace)" stroke="#C8ED70" stroke-opacity="0.55" stroke-width="1.4"/>
+  <line x1="86" y1="106" x2="118" y2="106" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="86" y1="118" x2="112" y2="118" stroke="#C8ED70" stroke-opacity="0.7" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="86" y1="130" x2="120" y2="130" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="86" y1="142" x2="106" y2="142" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Front isometric glass cube -->
+  <path d="M168 88 L216 106 L216 154 L168 172 L120 154 L120 106 Z" fill="url(#glassFace)" stroke="#C8ED70" stroke-opacity="0.72" stroke-width="1.6"/>
+  <path d="M168 88 L168 172M168 124 L216 106M168 124 L120 106" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1.2"/>
+
+  <!-- Upward growth bars + arrow -->
+  <rect x="132" y="64" width="11" height="22" rx="3" fill="#15966B" opacity="0.85"/>
+  <rect x="148" y="54" width="11" height="32" rx="3" fill="#23B57F" opacity="0.92"/>
+  <rect x="164" y="42" width="11" height="44" rx="3" fill="#C8ED70"/>
+  <path d="M128 60 L156 42 L182 28" stroke="url(#arrowUp)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M172 26 L186 25 L182 39" fill="#C8ED70"/>
+</svg>

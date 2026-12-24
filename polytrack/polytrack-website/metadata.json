@@ -1,0 +1,6 @@
+{
+  "name": "POLYTRACK",
+  "description": "Emerald Luxe polymer inventory management system for 450+ grades across 16 stock points in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

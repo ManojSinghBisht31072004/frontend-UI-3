@@ -1,0 +1,7 @@
+POLYTRACK WEBSITE ASSET PACK
+
+Each PNG is a separate crop from the generated visual asset sheet, with the source alpha channel retained. Assets are intended as starting-point visuals for recreating the supplied website design.
+
+Important: these are generated approximations, not the original source files from the screenshot. Some UI elements, partner marks, and text graphics may contain AI-generated inaccuracies. Recreate text, charts, buttons, and brand logos as HTML/CSS/SVG for production-quality fidelity.
+
+Files are PNG. Use them directly from your website public/assets folder.

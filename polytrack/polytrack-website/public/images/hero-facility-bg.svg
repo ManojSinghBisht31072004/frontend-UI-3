@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 620" fill="none" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="1440" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7FAF6"/>
+      <stop offset="52%" stop-color="#EEF5EE"/>
+      <stop offset="100%" stop-color="#DCEBE5"/>
+    </linearGradient>
+    <linearGradient id="cloudGrad" x1="900" y1="0" x2="1400" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#CFE0EC" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="siloMetal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C9D6DE"/>
+      <stop offset="42%" stop-color="#EBF1F5"/>
+      <stop offset="100%" stop-color="#9EB1BF"/>
+    </linearGradient>
+    <linearGradient id="siloDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8FA6B5"/>
+      <stop offset="55%" stop-color="#C5D4DE"/>
+      <stop offset="100%" stop-color="#6E8696"/>
+    </linearGradient>
+    <linearGradient id="waveGreen" x1="0" y1="540" x2="1440" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6CB95A"/>
+      <stop offset="40%" stop-color="#1E8B5F"/>
+      <stop offset="100%" stop-color="#0F3A2F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="620" fill="url(#skyGrad)"/>
+
+  <!-- Soft clouds behind right industrial silos -->
+  <ellipse cx="1180" cy="120" rx="280" ry="70" fill="url(#cloudGrad)"/>
+  <ellipse cx="1320" cy="175" rx="220" ry="60" fill="#FFFFFF" fill-opacity="0.55"/>
+
+  <!-- Industrial Polymer Plant Silhouette (Right Side) -->
+  <g opacity="0.72">
+    <!-- Far background tanks -->
+    <rect x="1040" y="320" width="90" height="230" fill="#B9CBD6" opacity="0.55"/>
+    <ellipse cx="1085" cy="320" rx="45" ry="12" fill="#D4E1E9"/>
+
+    <!-- Structural steel towers -->
+    <rect x="1150" y="210" width="58" height="330" fill="#9BB1BF" opacity="0.48"/>
+    <line x1="1150" y1="250" x2="1208" y2="250" stroke="#7D96A6" stroke-width="2" opacity="0.5"/>
+    <line x1="1150" y1="290" x2="1208" y2="290" stroke="#7D96A6" stroke-width="2" opacity="0.5"/>
+    <line x1="1150" y1="330" x2="1208" y2="330" stroke="#7D96A6" stroke-width="2" opacity="0.5"/>
+    <line x1="1150" y1="370" x2="1208" y2="370" stroke="#7D96A6" stroke-width="2" opacity="0.5"/>
+
+    <!-- Tall Polymer Silo 1 -->
+    <rect x="1222" y="220" width="56" height="310" fill="url(#siloMetal)"/>
+    <path d="M1222 220 C1222 204 1278 204 1278 220 Z" fill="#DDE7EE"/>
+    <rect x="1222" y="280" width="56" height="3" fill="#8FA6B5"/>
+    <rect x="1222" y="355" width="56" height="3" fill="#8FA6B5"/>
+
+    <!-- Tall Polymer Silo 2 -->
+    <rect x="1286" y="232" width="54" height="298" fill="url(#siloDark)"/>
+    <path d="M1286 232 C1286 218 1340 218 1340 232 Z" fill="#C7D6DF"/>
+    <rect x="1286" y="295" width="54" height="3" fill="#6E8696"/>
+
+    <!-- Tall Polymer Silo 3 -->
+    <rect x="1348" y="246" width="56" height="284" fill="url(#siloMetal)"/>
+    <path d="M1348 246 C1348 232 1404 232 1404 246 Z" fill="#E6EEF3"/>
+
+    <!-- Warehouse block -->
+    <rect x="1140" y="425" width="300" height="145" fill="#C4D4DE"/>
+    <rect x="1165" y="460" width="50" height="65" rx="3" fill="#9BB1BF" opacity="0.65"/>
+    <rect x="1230" y="460" width="50" height="65" rx="3" fill="#9BB1BF" opacity="0.65"/>
+    <rect x="1295" y="460" width="50" height="65" rx="3" fill="#9BB1BF" opacity="0.65"/>
+
+    <!-- Left subtle horizon plant fade -->
+    <rect x="650" y="400" width="60" height="140" fill="#D5E2DA" opacity="0.5"/>
+    <rect x="720" y="370" width="44" height="170" fill="#CBDAD2" opacity="0.45"/>
+    <rect x="772" y="415" width="120" height="125" fill="#D8E4DD" opacity="0.4"/>
+  </g>
+
+  <!-- Soft left fade so hero typography stays ultra-legible -->
+  <linearGradient id="leftFade" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#F7F8F3" stop-opacity="0.96"/>
+    <stop offset="70%" stop-color="#F7F8F3" stop-opacity="0.82"/>
+    <stop offset="100%" stop-color="#F7F8F3" stop-opacity="0"/>
+  </linearGradient>
+  <rect width="920" height="620" fill="url(#leftFade)"/>
+
+  <!-- Flowing Emerald & Lime Bottom Wave -->
+  <path d="M0 545 C260 605 560 590 880 560 C1140 536 1320 510 1440 520 L1440 620 L0 620 Z" fill="url(#waveGreen)" opacity="0.88"/>
+  <path d="M0 575 C320 620 680 575 1040 582 C1220 585 1350 560 1440 550 L1440 620 L0 620 Z" fill="#C8ED70" opacity="0.32"/>
+</svg>

@@ -1,0 +1,1 @@
+PolyTrack partner logo crops extracted from the user-provided screenshot.\nPNG files have transparent backgrounds and are enlarged 5x. Because the source is a small raster screenshot, these are not original vector/high-resolution brand files. For production, replace with official SVG/PNG assets from each brand.\n

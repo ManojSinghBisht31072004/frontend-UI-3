@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" fill="none">
+  <rect x="2" y="4" width="48" height="48" rx="13" fill="#123C32"/>
+  <path d="M26 12L40 20V36L26 44L12 36V20L26 12Z" stroke="#C8ED70" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M26 12V28M26 28L40 20M26 28L12 20" stroke="#15966B" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="26" cy="28" r="3.4" fill="#C8ED70"/>
+  <text x="62" y="34" fill="#123C32" font-family="Manrope, system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="0.06em">POLYTRACK</text>
+</svg>
