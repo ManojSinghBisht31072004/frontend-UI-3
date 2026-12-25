@@ -1,0 +1,187 @@
+import { ActivityMedia, ActivityRecord } from '../types/care';
+
+export const GALLERY_MEDIA: ActivityMedia[] = [
+  {
+    id: 'med-1',
+    src: '/images/courtyard-mobility-walk.jpg',
+    caption: 'Morning courtyard gait session with Nurse Elena',
+    album: 'Mobility',
+    date: 'Oct 16',
+    residentId: 'res-arthur',
+  },
+  {
+    id: 'med-2',
+    src: '/images/healthy-breakfast-care.jpg',
+    caption: 'Balanced morning nutrition tray — oatmeal & berries',
+    album: 'Nutrition',
+    date: 'Oct 16',
+    residentId: 'res-arthur',
+  },
+  {
+    id: 'med-3',
+    src: '/images/senior-painting-studio.jpg',
+    caption: 'Afternoon botanical watercolor group in East Studio',
+    album: 'Recreation',
+    date: 'Oct 15',
+    residentId: 'res-arthur',
+  },
+  {
+    id: 'med-4',
+    src: '/images/hero-care-consultation.jpg',
+    caption: 'Post-operative progress check-in with Dr. Sarah',
+    album: 'Clinical',
+    date: 'Oct 16',
+    residentId: 'res-evelyn',
+  },
+];
+
+export const INITIAL_ACTIVITIES: ActivityRecord[] = [
+  {
+    id: 'act-101',
+    residentId: 'res-arthur',
+    residentName: 'Arthur Pendelton',
+    room: 'Room 402B',
+    caregiverName: 'Nurse Elena Rostova',
+    caregiverRole: 'Registered Nurse',
+    category: 'Exercise',
+    status: 'Completed',
+    timestamp: '10:45 AM',
+    dateGroup: 'Today',
+    summary:
+      'Morning physical therapy session in courtyard. Completed 15 minutes of assisted walking exercises with steady gait and calm breathing.',
+    detailedNotes:
+      'Walked approximately 180 meters along the East Courtyard path using single-point cane with light standby assistance. Left ankle discomfort remained minimal (2/10). Post-session vitals normalized within 5 minutes. Encouraged light calf stretches prior to lunch.',
+    vitalsSnapshot: {
+      heartRate: 74,
+      bloodPressure: '124/80',
+      spO2: 98,
+    },
+    media: [GALLERY_MEDIA[0], GALLERY_MEDIA[2]],
+  },
+  {
+    id: 'act-102',
+    residentId: 'res-evelyn',
+    residentName: 'Evelyn Brooks',
+    room: 'Room 402A',
+    caregiverName: 'Dr. Sarah Jenkins',
+    caregiverRole: 'Lead Physician',
+    category: 'Health',
+    status: 'Completed',
+    timestamp: '11:30 AM',
+    dateGroup: 'Today',
+    summary:
+      'Post-operative recovery assessment completed. Incision site healing cleanly, pain well controlled, cleared for afternoon lounge visit.',
+    detailedNotes:
+      'Reviewed overnight vitals chart and nursing handoff notes. Range-of-motion exercises progressing ahead of schedule. Updated family portal summary for David Brooks.',
+    vitalsSnapshot: {
+      heartRate: 68,
+      bloodPressure: '118/76',
+      spO2: 99,
+    },
+    media: [GALLERY_MEDIA[3]],
+  },
+  {
+    id: 'act-103',
+    residentId: 'res-arthur',
+    residentName: 'Arthur Pendelton',
+    room: 'Room 402B',
+    caregiverName: 'Liam Vance',
+    caregiverRole: 'Senior Caregiver',
+    category: 'Meals',
+    status: 'Completed',
+    timestamp: '08:15 AM',
+    dateGroup: 'Today',
+    summary:
+      'Breakfast intake complete: oatmeal with fresh berries, whole grain toast, herbal tea, and full glass of water. Morning medication taken on schedule.',
+    detailedNotes:
+      'Appetite rated excellent (95% consumed). Hydrated 350 ml during breakfast. Socialized warmly with neighboring table guests.',
+    media: [GALLERY_MEDIA[1]],
+  },
+  {
+    id: 'act-104',
+    residentId: 'res-arthur',
+    residentName: 'Arthur Pendelton',
+    room: 'Room 402B',
+    caregiverName: 'Nurse Elena Rostova',
+    caregiverRole: 'Registered Nurse',
+    category: 'Daily Activities',
+    status: 'Requires Attention',
+    timestamp: '07:00 AM',
+    dateGroup: 'Today',
+    summary:
+      'Mild stiffness noted in left ankle during morning transfer. Applied warm compress and flagged PT team for afternoon gait evaluation.',
+    detailedNotes:
+      'No swelling or erythema present. Resident responded comfortably to 15-minute warm compress therapy before breakfast. Recommend monitoring weight-bearing balance during 3:00 PM walk.',
+    vitalsSnapshot: {
+      heartRate: 71,
+      bloodPressure: '126/82',
+      spO2: 98,
+    },
+  },
+  {
+    id: 'act-105',
+    residentId: 'res-walter',
+    residentName: 'Walter Simmons',
+    room: 'Room 309',
+    caregiverName: 'Dr. Marcus Chen',
+    caregiverRole: 'Cardiology Consultant',
+    category: 'Health',
+    status: 'Requires Attention',
+    timestamp: '09:15 AM',
+    dateGroup: 'Today',
+    summary:
+      'Resting blood pressure mildly elevated at 132/84 following morning wake-up. Scheduled re-check prior to midday medication round.',
+    detailedNotes:
+      'No dizziness or shortness of breath reported. SpO2 steady at 96%. Adjusted afternoon hydration reminder to encourage steady fluid intake.',
+    vitalsSnapshot: {
+      heartRate: 78,
+      bloodPressure: '132/84',
+      spO2: 96,
+    },
+  },
+  {
+    id: 'act-106',
+    residentId: 'res-margaret',
+    residentName: 'Margaret Hollis',
+    room: 'Room 314',
+    caregiverName: 'Liam Vance',
+    caregiverRole: 'Senior Caregiver',
+    category: 'Daily Activities',
+    status: 'In Progress',
+    timestamp: '01:10 PM',
+    dateGroup: 'Today',
+    summary:
+      'Participating in the afternoon watercolor painting session in East Studio. Engaged, cheerful mood, steady fine-motor focus.',
+    media: [GALLERY_MEDIA[2]],
+  },
+  {
+    id: 'act-107',
+    residentId: 'res-arthur',
+    residentName: 'Arthur Pendelton',
+    room: 'Room 402B',
+    caregiverName: 'Nurse Elena Rostova',
+    caregiverRole: 'Registered Nurse',
+    category: 'Daily Activities',
+    status: 'Completed',
+    timestamp: '04:20 PM',
+    dateGroup: 'Yesterday',
+    summary:
+      'Enjoyed 45 minutes in the community art studio painting botanical landscapes. Family video call scheduled for Sunday morning.',
+    media: [GALLERY_MEDIA[2]],
+  },
+  {
+    id: 'draft-1',
+    residentId: 'res-arthur',
+    residentName: 'Arthur Pendelton',
+    room: 'Room 402B',
+    caregiverName: 'Dr. Sarah Jenkins',
+    caregiverRole: 'Lead Physician',
+    category: 'Medication',
+    status: 'In Progress',
+    timestamp: 'Draft · Oct 16',
+    dateGroup: 'Today',
+    summary:
+      'Evening vitamin D & mobility supplement review pending pharmacy confirmation before tonight’s shift handoff.',
+    isDraft: true,
+  },
+];

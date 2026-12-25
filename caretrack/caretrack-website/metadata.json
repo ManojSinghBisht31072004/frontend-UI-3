@@ -1,0 +1,6 @@
+{
+  "name": "CareTrack",
+  "description": "Calm, real-time care coordination platform for hospitals, clinics, and assisted living care teams with unified activity timelines, vitals trends, and bedside update logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
